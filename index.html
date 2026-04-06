@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>AI 건강 음료</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: linear-gradient(to right, #74ebd5, #ACB6E5);
+            text-align: center;
+            padding: 50px;
+        }
+
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            width: 300px;
+            margin: auto;
+            box-shadow: 0px 10px 20px rgba(0,0,0,0.2);
+        }
+
+        h1 {
+            margin-bottom: 20px;
+        }
+
+        select, button {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: none;
+        }
+
+        button {
+            background: #4CAF50;
+            color: white;
+            font-size: 16px;
+        }
+
+        #result {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h1> AI 건강 음료</h1>
+
+    <label>피로도</label>
+    <select id="fatigue">
+        <option value="low">낮음</option>
+        <option value="high">높음</option>
+    </select>
+
+    <label> 운동 여부</label>
+    <select id="exercise">
+        <option value="no">안함</option>
+        <option value="yes">함</option>
+    </select>
+
+    <label> 집중도</label>
+    <select id="focus">
+        <option value="low">낮음</option>
+        <option value="high">높음</option>
+    </select>
+
+    <label> 수분 상태</label>
+    <select id="hydration">
+        <option value="low">부족</option>
+        <option value="high">충분</option>
+    </select>
+
+    <button onclick="sendData()">추천 받기</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
